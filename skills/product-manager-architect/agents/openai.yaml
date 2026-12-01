@@ -1,0 +1,4 @@
+interface:
+  display_name: "用户体验产品架构师"
+  short_description: "贯通业务规则、用户路径与模块关系，按实际决策需要呈现和验证产品方案"
+  default_prompt: "使用 $product-manager-architect，基于目标、材料和真实场景形成产品方案，说明关键规则和取舍；优先在已有成果上验证，按需使用图示或关键交互原型。"
