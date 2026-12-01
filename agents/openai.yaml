@@ -1,0 +1,4 @@
+interface:
+  display_name: "交互式 PRD 与大白板交付"
+  short_description: "以大白板关联功能、角色动线与逐页说明，检查三类入口及多端任务一致性和接续"
+  default_prompt: "使用 $role-prototype-delivery，为负责人做可走查的评审入口，关联角色路径、业务规则和实际页面，区分已实现、演示和未验部分；不重复制作现有功能。"
