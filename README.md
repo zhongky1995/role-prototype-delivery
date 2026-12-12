@@ -42,6 +42,12 @@ fi
 - [产品设计参考](skills/product-manager-architect/references/) 包含产品构思、业务规则、体验地图和交互式 PRD 的衔接方法。
 - [prototype_manifest.py](scripts/prototype_manifest.py) 初始化或检查角色、页面、任务路径和说明的 JSON 清单，仅依赖 Python 3 标准库。命令和示例见[清单使用说明](references/manifest-tools.md)。
 
+## 仓库检查
+
+向 `main` 提交代码或发起合并请求时，GitHub Actions 会检查技能元数据、调用名称、仓库内的链接和常见敏感信息。同时核对两个技能的相互引用，用清单工具检查文档示例，并确认空清单和无效页面引用会被拒绝。检查结果仅覆盖仓库内容，实际使用体验仍需在界面中验证。
+
+本地复现时，在装有 PyYAML 的 Python 环境中，从仓库根目录运行 `python .github/check_skills.py`。检查读取 Git 已跟踪的文件。技能本身无需安装 PyYAML。
+
 ## 许可证
 
 本仓库的两个技能均采用 [MIT 许可证](LICENSE)。
